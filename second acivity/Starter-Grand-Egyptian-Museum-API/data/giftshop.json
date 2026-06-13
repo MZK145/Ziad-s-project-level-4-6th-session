@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "name": "Tutankhamun Keychain",
+    "price": 50
+  },
+  {
+    "id": 2,
+    "name": "Pharaoh Mug",
+    "price": 120
+  },
+  {
+    "id": 3,
+    "name": "Mini Pyramid",
+    "price": 200
+  }
+]

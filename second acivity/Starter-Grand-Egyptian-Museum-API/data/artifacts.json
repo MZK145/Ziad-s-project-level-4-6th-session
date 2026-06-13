@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Golden Mask of Tutankhamun",
+    "era": "ancient",
+    "material": "gold"
+  },
+  {
+    "id": 2,
+    "name": "Rosetta Stone",
+    "era": "ptolemaic",
+    "material": "granodiorite"
+  },
+  {
+    "id": 3,
+    "name": "Statue of Ramses II",
+    "era": "ancient",
+    "material": "stone"
+  }
+]

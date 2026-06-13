@@ -1,0 +1,16 @@
+{
+  "name": "feedback-wall-api",
+  "version": "1.0.0",
+  "main": "Routes/app.js",
+  "scripts": {
+    "start": "node Routes/app.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "type": "module",
+  "description": "",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
